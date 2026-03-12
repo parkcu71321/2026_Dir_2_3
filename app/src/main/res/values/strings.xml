@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">2026_Dir_2_3</string>
+    <string name="btn1_str">Opening the naver.com</string>
+    <string name="btn2_str">Call police</string>
+    <string name="btn3_str">Opening the gallery</string>
+    <string name="btn4_str">Exit</string>
+</resources>
